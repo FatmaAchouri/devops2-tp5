@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/wissemwis/devops2-tp5-recette.git
+    repoURL: https://github.com/FatmaAchouri/devops2-tp5.git
     targetRevision: main
     path: k8s
   destination:
